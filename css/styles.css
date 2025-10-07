@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(255, 102, 0);
+    text-align: center
+}
+div#resultadoIMC{
+    font-size:1.5em;
+    font-weight: 800;
+    color: rgb(0, 255, 0);
+
+}
+img{
+    box-shadow: 23px 23px 23px rgb(156, 156, 156);
+}
